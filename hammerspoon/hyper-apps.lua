@@ -9,6 +9,7 @@ local windowFilter = hs.window.filter.new()
 windowFilter:setCurrentSpace(true)
 
 local bindingsList = {
+  { 'a', 'Spook Code' },              -- "A" for "Agents"
   { 'b', 'Firefox Developer Edition' },                 -- "B" for "Browser"
   { 'c', 'Claude' },                 -- "C" for "Claude"
   { 'd', 'Discord' },                 -- "D" for "Discord"
