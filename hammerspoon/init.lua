@@ -13,11 +13,6 @@ KSheet:bindHotkeys({toggle = {{'ctrl', 'cmd', 'alt'}, "/"}})
 -----------------------------------------------
 local log = hs.logger.new('init.lua', 'debug')
 
--- Use Control+` to reload Hammerspoon config
-hs.hotkey.bind({'ctrl'}, '`', nil, function()
-    hs.reload()
-end)
-
 -- Hyper and Shyper ; replace cmd `
 hs.hotkey.bind({'ctrl', 'alt', 'cmd'}, ';', nil, function()
     hs.eventtap.keyStroke("cmd", "`")
